@@ -1,4 +1,4 @@
-# Promotion：販売促進施策
+# Promotion：販売促進
 
 ## オウンドメディア
 ### Webサイト
