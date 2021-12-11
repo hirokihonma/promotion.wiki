@@ -26,6 +26,7 @@
 * メディアプランニング
 ### オウンドメディア
 * SEO
+  * Search Console
 * MA
 * SFA
 * CRM
